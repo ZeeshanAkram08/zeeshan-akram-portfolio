@@ -16,6 +16,17 @@ export const experience: Experience[] = [
       "Leading infrastructure modernization, Azure SRE research and enterprise security solution evaluations.",
     workstreams: [
       {
+        title: "Application Infrastructure Modernization and Automation with Azure Bicep",
+        points: [
+          "Designed and provisioned modern Azure application infrastructure using Azure Bicep (Infrastructure as Code), enabling consistent, repeatable and automated deployments.",
+          "Developed reusable and parameterized Bicep templates to define and manage Azure resources, improving infrastructure standardization and maintainability.",
+          "Automated the provisioning and configuration of application hosting environments, integrating Azure services and their required dependencies.",
+          "Implemented Infrastructure as Code practices to streamline environment deployment, minimize manual configuration and maintain consistency across development, staging and production environments.",
+          "Integrated Bicep deployments with CI/CD workflows to enable automated infrastructure delivery, version control and reliable deployment management.",
+          "Improved infrastructure scalability, operational efficiency and maintainability through declarative deployments and reusable infrastructure components."
+        ],
+      },
+      {
         title: "Legacy Application Modernization & Migration",
         points: [
           "Led the end-to-end modernization of a legacy web application, migrating from Windows Server 2016 + PostgreSQL 11 to Windows Server 2025 + PostgreSQL 18.",
